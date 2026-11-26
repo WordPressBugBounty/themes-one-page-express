@@ -184,7 +184,7 @@ function one_page_express_parse_eff( $text ) {
 		if ( count( $alternative_texts ) ) {
 			$str = json_encode( array_merge( $strings, $alternative_texts ) );
 		}
-		$text = str_replace( $orig, '<span data-text-effect="' . esc_attr( $str ) . '">' . $strings[0] . '</span>', $text );
+		$text = str_replace( $orig, '<span data-text-effect="' . esc_attr( $str ) . '">' . esc_html( $strings[0] ) . '</span>', $text );
 	}
 
 	return $text;

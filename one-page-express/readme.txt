@@ -2,8 +2,8 @@
 
 Contributors: horearadu
 Tags:   one-column, right-sidebar, custom-header, custom-menu, custom-logo, full-width-template, theme-options, translation-ready, blog, featured-images, threaded-comments
-Requires at least: 5.6
-Tested up to: 7.1
+Requires at least: 7.0
+Tested up to: 7.2
 
 == Description ==
 

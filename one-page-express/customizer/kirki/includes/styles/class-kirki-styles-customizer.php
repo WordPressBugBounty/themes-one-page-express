@@ -121,7 +121,10 @@ if ( ! class_exists( 'Kirki_Styles_Customizer' ) ) {
 		 */
 		public function customizer_styles() {
 			wp_enqueue_style( 'kirki-customizer-css', trailingslashit( Kirki::$url ) . 'assets/css/customizer.css', null );
-			wp_add_inline_style( 'kirki-customizer-css', $this->custom_css() );
+			$custom_css = $this->custom_css();
+			if ( $custom_css ) {
+				wp_add_inline_style( 'kirki-customizer-css', $custom_css );
+			}
 		}
 
 		/**

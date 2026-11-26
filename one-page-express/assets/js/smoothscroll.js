@@ -168,7 +168,9 @@ jQuery(document).ready(function () {
             var href = elem.attr('href');
             var target = elem.attr('target');
             var hash = getHash(href);
-            if (hash && hash !== 'wp-toolbar') {
+            // skip the admin bar links ( "Skip to toolbar" #wp-toolbar, "Skip toolbar" #wp-toolbar-skip-target ):
+            // their targets are not page sections, and the scroll spy would keep that hash in the URL
+            if (hash && hash !== 'wp-toolbar' && !elem.closest('#wpadminbar').length) {
                 try {
                     var section = jQuery("#" + hash);
                     if (section.length > 0) {
